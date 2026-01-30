@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-body: "Space Grotesk", "Avenir Next", "Futura", sans-serif;
+  --font-display: "Unbounded", "Avenir Next", "Futura", sans-serif;
+}
+
+body {
+  @apply bg-sand text-ink font-body;
+}
+
+.radial-bg {
+  background:
+    radial-gradient(circle at 10% 20%, rgba(29, 127, 110, 0.15), transparent 50%),
+    radial-gradient(circle at 80% 30%, rgba(233, 104, 46, 0.12), transparent 55%),
+    radial-gradient(circle at 60% 80%, rgba(47, 58, 143, 0.12), transparent 50%);
+}
+
+.react-flow__node {
+  cursor: pointer;
+  transition: transform 160ms ease, filter 160ms ease;
+}
+
+.react-flow__node:hover {
+  transform: scale(1.02);
+  filter: brightness(1.03) saturate(1.05);
+}

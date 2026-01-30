@@ -1,0 +1,82 @@
+{
+  "home": {
+    "label": "learnpath.com",
+    "keywords": ["study", "projects", "links", "index"],
+    "links": ["sports", "school", "games", "lab"],
+    "popularity": 7,
+    "trusted": false,
+    "position": { "x": 50, "y": 50 }
+  },
+  "sports": {
+    "label": "campusgym.com",
+    "keywords": ["fitness", "ranking", "score", "study"],
+    "links": ["health", "stadium", "map"],
+    "popularity": 6,
+    "trusted": true,
+    "position": { "x": 20, "y": 25 }
+  },
+  "school": {
+    "label": "classroom.edu",
+    "keywords": ["study", "class", "search", "ranking"],
+    "links": ["library", "lab", "map"],
+    "popularity": 8,
+    "trusted": true,
+    "position": { "x": 70, "y": 25 }
+  },
+  "games": {
+    "label": "playzone.eu",
+    "keywords": ["games", "missions", "score", "ranking"],
+    "links": ["tournament", "map"],
+    "popularity": 5,
+    "trusted": false,
+    "position": { "x": 50, "y": 85 }
+  },
+  "health": {
+    "label": "healthtrack.com",
+    "keywords": ["fitness", "energy", "search", "ranking"],
+    "links": [],
+    "popularity": 4,
+    "trusted": true,
+    "position": { "x": 8, "y": 55 }
+  },
+  "stadium": {
+    "label": "arenastream.adu",
+    "keywords": ["events", "ranking", "score", "links"],
+    "links": ["map"],
+    "popularity": 6,
+    "trusted": false,
+    "position": { "x": 28, "y": 55 }
+  },
+  "library": {
+    "label": "librarybox.co",
+    "keywords": ["study", "projects", "search", "index"],
+    "links": ["map"],
+    "popularity": 9,
+    "trusted": true,
+    "position": { "x": 62, "y": 55 }
+  },
+  "lab": {
+    "label": "sciencelab.io",
+    "keywords": ["science", "projects", "index", "ranking"],
+    "links": ["map"],
+    "popularity": 7,
+    "trusted": false,
+    "position": { "x": 80, "y": 55 }
+  },
+  "tournament": {
+    "label": "tourneyhub.ie",
+    "keywords": ["games", "score", "ranking", "events"],
+    "links": [],
+    "popularity": 3,
+    "trusted": false,
+    "position": { "x": 42, "y": 95 }
+  },
+  "map": {
+    "label": "campusmap.com",
+    "keywords": ["links", "index", "search", "events"],
+    "links": [],
+    "popularity": 5,
+    "trusted": true,
+    "position": { "x": 50, "y": 65 }
+  }
+}

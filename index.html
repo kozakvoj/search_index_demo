@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crawler demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">Zjednoduseny model webu a crawlera</p>
+          <h1>Bubliny stranek + tabulky To Visit a Visited</h1>
+          <p class="lead">
+            Klikni na bublinu ve stavu To Visit. Objevi se dalsi bubliny
+            (odkazy) a zapisi se klicova slova stranky.
+          </p>
+        </div>
+        <div class="legend">
+          <div class="legend-item">
+            <span class="dot dot-visit"></span> To Visit
+          </div>
+          <div class="legend-item">
+            <span class="dot dot-visited"></span> Visited
+          </div>
+          <div class="legend-item">
+            <span class="dot dot-current"></span> Prave otevrena
+          </div>
+        </div>
+      </header>
+
+      <nav class="tabs">
+        <button class="tab-btn is-active" data-tab="browse">Prochazeni</button>
+        <button class="tab-btn" data-tab="keywords">Klicova slova</button>
+        <button class="tab-btn" data-tab="rules">Pravidla a omezeni</button>
+      </nav>
+
+      <section class="tab-panel is-active" id="browse">
+        <div class="grid">
+          <div class="graph-card">
+            <div class="graph-bg"></div>
+            <div class="graph" id="graph"></div>
+          </div>
+          <div class="side">
+            <div class="panel">
+              <h2>To Visit</h2>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Stranka</th>
+                    <th>Stav</th>
+                  </tr>
+                </thead>
+                <tbody id="toVisitBody"></tbody>
+              </table>
+            </div>
+            <div class="panel">
+              <h2>Visited</h2>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Stranka</th>
+                    <th>Kliknuto</th>
+                  </tr>
+                </thead>
+                <tbody id="visitedBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="keywords">
+        <div class="keywords-layout">
+          <div class="panel wide">
+            <h2>Zapisy klicovych slov</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Stranka</th>
+                  <th>Klicova slova</th>
+                </tr>
+              </thead>
+              <tbody id="keywordsBody"></tbody>
+            </table>
+          </div>
+          <div class="note">
+            <h3>Jak cist tabulku</h3>
+            <p>
+              Kazda radka je jedna navstivena stranka. Crawler si pamatuje jen
+              seznam klicovych slov, nic vic.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="rules">
+        <div class="rules">
+          <div class="panel">
+            <h2>Pravidla</h2>
+            <ol>
+              <li>Start: jedna bublina je v To Visit, Visited je prazdne.</li>
+              <li>Klik: otevri stranku a precti jeji klicova slova.</li>
+              <li>Stranku presun do Visited.</li>
+              <li>Odkazy ze stranky pridej do To Visit (pokud tam nejsou).</li>
+              <li>Opakuj, dokud je To Visit plne.</li>
+            </ol>
+          </div>
+          <div class="panel">
+            <h2>Co crawler neumi</h2>
+            <ul>
+              <li>Nezna stranky, na ktere nevede zadny odkaz.</li>
+              <li>Nevidi text mimo klicova slova.</li>
+              <li>Nerozumi vyznamu slov ani obrazkum.</li>
+              <li>Neumi sam rozhodnout, co je dulezite.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h2>Bez programovani</h2>
+            <p>
+              Pouzijte karticky: kazda karticka je stranka se seznamem slov a
+              odkazu. Dva sloupce na tabuli: To Visit a Visited. Studenti
+              presouvaji karticky a zapisuji slova do tabulky.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
